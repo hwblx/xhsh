@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<teaCatalog>
+
+    <category name="Green Tea">
+
+        <tea id="G001">
+            <name>Dragon Well</name>
+            <description>Fresh green tea with a mild nutty flavor.</description>
+            <origin>
+                <country>China</country>
+                <region>Zhejiang</region>
+            </origin>
+            <details>
+                <harvest>Spring</harvest>
+                <caffeine>Medium</caffeine>
+            </details>
+        </tea>
+
+        <tea id="G002">
+            <name>Sencha Premium</name>
+            <description>Japanese green tea with grassy and refreshing notes.</description>
+            <origin>
+                <country>Japan</country>
+                <region>Shizuoka</region>
+            </origin>
+            <details>
+                <harvest>Summer</harvest>
+                <caffeine>Medium</caffeine>
+            </details>
+        </tea>
+
+        <tea id="G003">
+            <name>Jasmine Green</name>
+            <description>Green tea scented with delicate jasmine flowers.</description>
+            <origin>
+                <country>China</country>
+                <region>Fujian</region>
+            </origin>
+            <details>
+                <harvest>Spring</harvest>
+                <caffeine>Medium</caffeine>
+            </details>
+        </tea>
+
+        <tea id="G004">
+            <name>Matcha Ceremonial</name>
+            <description>Finely ground green tea with a rich umami taste.</description>
+            <origin>
+                <country>Japan</country>
+                <region>Uji</region>
+            </origin>
+            <details>
+                <harvest>Spring</harvest>
+                <caffeine>High</caffeine>
+            </details>
+        </tea>
+
+    </category>
+
+
+    <category name="Black Tea">
+
+        <tea id="B001">
+            <name>Assam Breakfast</name>
+            <description>Strong black tea with rich malty aromas.</description>
+            <origin>
+                <country>India</country>
+                <region>Assam</region>
+            </origin>
+            <details>
+                <harvest>Summer</harvest>
+                <caffeine>High</caffeine>
+            </details>
+        </tea>
+
+        <tea id="B002">
+            <name>Darjeeling First Flush</name>
+            <description>Light black tea with floral and fruity notes.</description>
+            <origin>
+                <country>India</country>
+                <region>Darjeeling</region>
+            </origin>
+            <details>
+                <harvest>Spring</harvest>
+                <caffeine>Medium</caffeine>
+            </details>
+        </tea>
+
+        <tea id="B003">
+            <name>Ceylon Highland</name>
+            <description>Bright black tea with citrus undertones.</description>
+            <origin>
+                <country>Sri Lanka</country>
+                <region>Nuwara Eliya</region>
+            </origin>
+            <details>
+                <harvest>Winter</harvest>
+                <caffeine>High</caffeine>
+            </details>
+        </tea>
+
+        <tea id="B004">
+            <name>Golden Yunnan</name>
+            <description>Smooth black tea with honey and cocoa notes.</description>
+            <origin>
+                <country>China</country>
+                <region>Yunnan</region>
+            </origin>
+            <details>
+                <harvest>Autumn</harvest>
+                <caffeine>Medium</caffeine>
+            </details>
+        </tea>
+
+    </category>
+
+</teaCatalog>
